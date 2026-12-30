@@ -38,7 +38,7 @@ protocol to an ESP32. The firmware executes it in real time, using a standalone
 
 ### Demo
 
-https://github.com/user-attachments/assets/d8569d83-d554-4cd4-81b4-a376247b00c8
+https://github.com/user-attachments/assets/15abb470-176b-4790-90a1-b20399c1bdd5
 
 <br>
 
