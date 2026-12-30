@@ -38,6 +38,10 @@ protocol to an ESP32. The firmware executes it in real time, using a standalone
 
 ### Demo
 
+https://github.com/user-attachments/assets/d8569d83-d554-4cd4-81b4-a376247b00c8
+
+<br>
+
 <p align="center">
   <img src="./docs/assets/gallery/vekint.png" alt="The Vektrel terminal interface, shown in VS Code and Zed" width="580px">
   <br>
