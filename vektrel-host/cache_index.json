@@ -1,0 +1,5 @@
+["f7ef8e22fa37e2ee3fd64b725dbac5eab7dd1b5f8e3e3a4716a7b426ec4099a4"]
+[pipeline]
+vpype-path = "~/.vpype.toml"
+gwrite-profile = "gcode_prf"
+vpype-c-path = "~/.vpype.toml"

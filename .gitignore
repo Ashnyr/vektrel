@@ -1,0 +1,11 @@
+/.vscode
+/.zed
+
+debug/
+target/
+
+vektrel-inspector
+scripts
+
+.md
+LICENSE

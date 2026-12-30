@@ -1,0 +1,53 @@
+[package]
+edition      = "2024"
+name         = "firmware-rs"
+rust-version.workspace = true
+version      = "0.1.0"
+
+[[bin]]
+name = "firmware-rs"
+path = "./src/bin/main.rs"
+
+[dependencies]
+esp-hal = { version = "~1.0", features = ["esp32", "unstable"] }
+
+esp-rtos = { version = "0.2.0", features = ["embassy", "esp32"] }
+
+esp-bootloader-esp-idf = { version = "0.4.0", features = ["esp32"] }
+
+embassy-executor = { version = "0.9.1", features = [] }
+embassy-time     = "0.5.0"
+
+critical-section = "1.2.0"
+static_cell      = "2.1.1"
+embedded-io-async = "0.7.0"
+serde = { version = "1", default-features = false, features = ["derive"] }
+
+emblize          = { git = "https://github.com/XcrDevv/Emblize", rev = "09853ea", default-features = false, features = ["frame"]}
+embassy-sync = "0.7.2"
+heapless = { version = "0.9.2", features = ["serde"] }
+libm = "0.2.16"
+fixed = "1.30.0"
+thiserror = { version = "2.0.18", default-features = false }
+ringbuffer = { version = "0.16.0", default-features = false }
+esp-hal-servo = { version = "0.4", features = ["esp32", "async"], default-features = false }
+embassy-futures = "0.1.2"
+vektrel-motion = { workspace = true }
+vektrel-diagnostics = { workspace = true, features = ["embassy"] }
+
+[profile.dev]
+# Rust debug is too slow.
+# For debug builds always builds with some optimization
+opt-level = "s"
+
+[profile.release]
+codegen-units    = 1     # LLVM can perform better optimizations using a single thread
+debug            = 2
+debug-assertions = false
+incremental      = false
+lto              = 'fat'
+opt-level        = 2
+overflow-checks  = false
+
+[features]
+dev-logs = []

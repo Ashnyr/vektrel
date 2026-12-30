@@ -1,0 +1,21 @@
+[package]
+edition = "2024"
+name = "vektrel-motion"
+rust-version.workspace = true
+version = "0.1.0"
+
+[[bin]]
+name = "estimator"
+required-features = ["bin"]
+
+[features]
+bin = ["dep:clap", 'dep:anyhow']
+
+[dependencies]
+clap = { version = "4.6.5", features = ["derive"], optional = true }
+anyhow = { version = "1.0.104", optional = true }
+
+emblize = { git = "https://github.com/XcrDevv/Emblize", rev = "09853ea", default-features = false }
+fixed = "1.31.0"
+libm = "0.2.16"
+thiserror = { version = "2.0.20", default-features = false }

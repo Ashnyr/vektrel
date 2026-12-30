@@ -1,0 +1,3 @@
+[pipeline]
+vpype-c-path = "~/.vype.toml"
+gwrite-profile = "gcode_prf"

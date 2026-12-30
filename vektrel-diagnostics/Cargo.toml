@@ -1,0 +1,13 @@
+[package]
+edition = "2024"
+name = "vektrel-diagnostics"
+rust-version.workspace = true
+version = "0.1.0"
+
+[features]
+default = []
+std = []
+embassy = ["dep:embassy-time"]
+
+[dependencies]
+embassy-time = { version = "0.5.0", optional = true }
